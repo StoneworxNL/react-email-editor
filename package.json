@@ -28,13 +28,13 @@
     },
     "devDependencies": {
         "@mendix/pluggable-widgets-tools": "11.12.1",
-        "@rollup/plugin-commonjs": "29.0.3"
+        "@rollup/plugin-commonjs": "29.1.0"
     },
     "dependencies": {
-        "@react-email/editor": "1.8.4",
+        "@react-email/editor": "1.8.15",
         "classnames": "^2.5.1",
-        "@tiptap/pm": "3.33.1",
-        "@tiptap/react": "3.33.1"
+        "@tiptap/pm": "3.35.2",
+        "@tiptap/react": "3.35.2"
     },
     "comment_react_version": [
         "Both the toolchain major and React must match the target Studio Pro.",
